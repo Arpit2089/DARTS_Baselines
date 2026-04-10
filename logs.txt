@@ -1,0 +1,299 @@
+========================================
+🚀 Starting DARTS on TINY_IMAGENET
+========================================
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 1/300 | Search Acc: 0.0135 | Best Op: AvgPool | [3x3: 0.20 | 5x5: 0.20 | Max: 0.20 | Avg: 0.20 | Skip: 0.20]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 2/300 | Search Acc: 0.0200 | Best Op: 5x5 Conv | [3x3: 0.20 | 5x5: 0.20 | Max: 0.20 | Avg: 0.20 | Skip: 0.20]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 3/300 | Search Acc: 0.0245 | Best Op: 5x5 Conv | [3x3: 0.20 | 5x5: 0.20 | Max: 0.20 | Avg: 0.20 | Skip: 0.20]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 4/300 | Search Acc: 0.0310 | Best Op: 5x5 Conv | [3x3: 0.20 | 5x5: 0.20 | Max: 0.20 | Avg: 0.20 | Skip: 0.20]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 5/300 | Search Acc: 0.0275 | Best Op: 5x5 Conv | [3x3: 0.20 | 5x5: 0.20 | Max: 0.20 | Avg: 0.20 | Skip: 0.20]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 6/300 | Search Acc: 0.0320 | Best Op: 5x5 Conv | [3x3: 0.20 | 5x5: 0.20 | Max: 0.20 | Avg: 0.20 | Skip: 0.20]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 7/300 | Search Acc: 0.0350 | Best Op: 5x5 Conv | [3x3: 0.20 | 5x5: 0.20 | Max: 0.20 | Avg: 0.20 | Skip: 0.20]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 8/300 | Search Acc: 0.0365 | Best Op: 3x3 Conv | [3x3: 0.20 | 5x5: 0.20 | Max: 0.20 | Avg: 0.20 | Skip: 0.20]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 9/300 | Search Acc: 0.0400 | Best Op: 3x3 Conv | [3x3: 0.21 | 5x5: 0.21 | Max: 0.20 | Avg: 0.20 | Skip: 0.20]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 10/300 | Search Acc: 0.0495 | Best Op: 3x3 Conv | [3x3: 0.21 | 5x5: 0.21 | Max: 0.20 | Avg: 0.20 | Skip: 0.20]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 11/300 | Search Acc: 0.0505 | Best Op: 3x3 Conv | [3x3: 0.21 | 5x5: 0.21 | Max: 0.20 | Avg: 0.20 | Skip: 0.20]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 12/300 | Search Acc: 0.0515 | Best Op: 3x3 Conv | [3x3: 0.21 | 5x5: 0.21 | Max: 0.20 | Avg: 0.20 | Skip: 0.20]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 13/300 | Search Acc: 0.0450 | Best Op: 5x5 Conv | [3x3: 0.21 | 5x5: 0.21 | Max: 0.20 | Avg: 0.19 | Skip: 0.19]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 14/300 | Search Acc: 0.0585 | Best Op: 5x5 Conv | [3x3: 0.21 | 5x5: 0.21 | Max: 0.19 | Avg: 0.19 | Skip: 0.19]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 15/300 | Search Acc: 0.0535 | Best Op: 3x3 Conv | [3x3: 0.21 | 5x5: 0.21 | Max: 0.19 | Avg: 0.19 | Skip: 0.19]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 16/300 | Search Acc: 0.0560 | Best Op: 3x3 Conv | [3x3: 0.21 | 5x5: 0.21 | Max: 0.19 | Avg: 0.19 | Skip: 0.19]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 17/300 | Search Acc: 0.0555 | Best Op: 5x5 Conv | [3x3: 0.21 | 5x5: 0.21 | Max: 0.19 | Avg: 0.19 | Skip: 0.19]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 18/300 | Search Acc: 0.0555 | Best Op: 5x5 Conv | [3x3: 0.21 | 5x5: 0.21 | Max: 0.19 | Avg: 0.19 | Skip: 0.19]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 19/300 | Search Acc: 0.0590 | Best Op: 5x5 Conv | [3x3: 0.21 | 5x5: 0.21 | Max: 0.19 | Avg: 0.19 | Skip: 0.19]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 20/300 | Search Acc: 0.0735 | Best Op: 5x5 Conv | [3x3: 0.21 | 5x5: 0.21 | Max: 0.19 | Avg: 0.19 | Skip: 0.19]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 21/300 | Search Acc: 0.0730 | Best Op: 5x5 Conv | [3x3: 0.21 | 5x5: 0.21 | Max: 0.19 | Avg: 0.19 | Skip: 0.19]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 22/300 | Search Acc: 0.0630 | Best Op: 5x5 Conv | [3x3: 0.21 | 5x5: 0.21 | Max: 0.19 | Avg: 0.19 | Skip: 0.19]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 23/300 | Search Acc: 0.0675 | Best Op: 5x5 Conv | [3x3: 0.21 | 5x5: 0.21 | Max: 0.19 | Avg: 0.19 | Skip: 0.19]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 24/300 | Search Acc: 0.0675 | Best Op: 5x5 Conv | [3x3: 0.21 | 5x5: 0.21 | Max: 0.19 | Avg: 0.19 | Skip: 0.19]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 25/300 | Search Acc: 0.0705 | Best Op: 5x5 Conv | [3x3: 0.21 | 5x5: 0.21 | Max: 0.19 | Avg: 0.19 | Skip: 0.19]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 26/300 | Search Acc: 0.0735 | Best Op: 5x5 Conv | [3x3: 0.21 | 5x5: 0.22 | Max: 0.19 | Avg: 0.19 | Skip: 0.19]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 27/300 | Search Acc: 0.0750 | Best Op: 5x5 Conv | [3x3: 0.22 | 5x5: 0.22 | Max: 0.19 | Avg: 0.19 | Skip: 0.19]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 28/300 | Search Acc: 0.0695 | Best Op: 5x5 Conv | [3x3: 0.22 | 5x5: 0.22 | Max: 0.19 | Avg: 0.19 | Skip: 0.19]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 29/300 | Search Acc: 0.0705 | Best Op: 5x5 Conv | [3x3: 0.22 | 5x5: 0.22 | Max: 0.19 | Avg: 0.19 | Skip: 0.19]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 30/300 | Search Acc: 0.0740 | Best Op: 5x5 Conv | [3x3: 0.22 | 5x5: 0.22 | Max: 0.19 | Avg: 0.19 | Skip: 0.19]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 31/300 | Search Acc: 0.0750 | Best Op: 5x5 Conv | [3x3: 0.22 | 5x5: 0.22 | Max: 0.19 | Avg: 0.19 | Skip: 0.19]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 32/300 | Search Acc: 0.0695 | Best Op: 5x5 Conv | [3x3: 0.22 | 5x5: 0.22 | Max: 0.19 | Avg: 0.19 | Skip: 0.19]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 33/300 | Search Acc: 0.0690 | Best Op: 5x5 Conv | [3x3: 0.22 | 5x5: 0.22 | Max: 0.19 | Avg: 0.19 | Skip: 0.19]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 34/300 | Search Acc: 0.0785 | Best Op: 5x5 Conv | [3x3: 0.22 | 5x5: 0.22 | Max: 0.19 | Avg: 0.19 | Skip: 0.19]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 35/300 | Search Acc: 0.0745 | Best Op: 5x5 Conv | [3x3: 0.22 | 5x5: 0.22 | Max: 0.19 | Avg: 0.19 | Skip: 0.19]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 36/300 | Search Acc: 0.0765 | Best Op: 5x5 Conv | [3x3: 0.22 | 5x5: 0.22 | Max: 0.19 | Avg: 0.19 | Skip: 0.19]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 37/300 | Search Acc: 0.0755 | Best Op: 5x5 Conv | [3x3: 0.22 | 5x5: 0.22 | Max: 0.19 | Avg: 0.19 | Skip: 0.19]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 38/300 | Search Acc: 0.0760 | Best Op: 5x5 Conv | [3x3: 0.22 | 5x5: 0.22 | Max: 0.19 | Avg: 0.19 | Skip: 0.18]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 39/300 | Search Acc: 0.0790 | Best Op: 5x5 Conv | [3x3: 0.22 | 5x5: 0.22 | Max: 0.19 | Avg: 0.19 | Skip: 0.18]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 40/300 | Search Acc: 0.0820 | Best Op: 5x5 Conv | [3x3: 0.22 | 5x5: 0.22 | Max: 0.19 | Avg: 0.18 | Skip: 0.18]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 41/300 | Search Acc: 0.0800 | Best Op: 5x5 Conv | [3x3: 0.22 | 5x5: 0.22 | Max: 0.19 | Avg: 0.18 | Skip: 0.18]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 42/300 | Search Acc: 0.0885 | Best Op: 5x5 Conv | [3x3: 0.22 | 5x5: 0.23 | Max: 0.18 | Avg: 0.18 | Skip: 0.18]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 43/300 | Search Acc: 0.0845 | Best Op: 5x5 Conv | [3x3: 0.22 | 5x5: 0.23 | Max: 0.18 | Avg: 0.18 | Skip: 0.18]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 44/300 | Search Acc: 0.0820 | Best Op: 5x5 Conv | [3x3: 0.22 | 5x5: 0.23 | Max: 0.18 | Avg: 0.18 | Skip: 0.18]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 45/300 | Search Acc: 0.0900 | Best Op: 5x5 Conv | [3x3: 0.22 | 5x5: 0.23 | Max: 0.18 | Avg: 0.18 | Skip: 0.18]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 46/300 | Search Acc: 0.0800 | Best Op: 5x5 Conv | [3x3: 0.22 | 5x5: 0.23 | Max: 0.18 | Avg: 0.18 | Skip: 0.18]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 47/300 | Search Acc: 0.0820 | Best Op: 5x5 Conv | [3x3: 0.22 | 5x5: 0.23 | Max: 0.18 | Avg: 0.18 | Skip: 0.18]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 48/300 | Search Acc: 0.0880 | Best Op: 5x5 Conv | [3x3: 0.22 | 5x5: 0.23 | Max: 0.18 | Avg: 0.18 | Skip: 0.18]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 49/300 | Search Acc: 0.0860 | Best Op: 5x5 Conv | [3x3: 0.22 | 5x5: 0.23 | Max: 0.18 | Avg: 0.18 | Skip: 0.18]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 50/300 | Search Acc: 0.0900 | Best Op: 5x5 Conv | [3x3: 0.22 | 5x5: 0.23 | Max: 0.18 | Avg: 0.18 | Skip: 0.18]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 51/300 | Search Acc: 0.0855 | Best Op: 5x5 Conv | [3x3: 0.22 | 5x5: 0.23 | Max: 0.18 | Avg: 0.18 | Skip: 0.18]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 52/300 | Search Acc: 0.0845 | Best Op: 5x5 Conv | [3x3: 0.22 | 5x5: 0.23 | Max: 0.18 | Avg: 0.18 | Skip: 0.18]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 53/300 | Search Acc: 0.0835 | Best Op: 5x5 Conv | [3x3: 0.22 | 5x5: 0.23 | Max: 0.18 | Avg: 0.18 | Skip: 0.18]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 54/300 | Search Acc: 0.0835 | Best Op: 5x5 Conv | [3x3: 0.22 | 5x5: 0.23 | Max: 0.18 | Avg: 0.18 | Skip: 0.18]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 55/300 | Search Acc: 0.0885 | Best Op: 5x5 Conv | [3x3: 0.22 | 5x5: 0.23 | Max: 0.18 | Avg: 0.18 | Skip: 0.18]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 56/300 | Search Acc: 0.0885 | Best Op: 5x5 Conv | [3x3: 0.22 | 5x5: 0.23 | Max: 0.18 | Avg: 0.18 | Skip: 0.18]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 57/300 | Search Acc: 0.0835 | Best Op: 5x5 Conv | [3x3: 0.22 | 5x5: 0.23 | Max: 0.18 | Avg: 0.18 | Skip: 0.18]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 58/300 | Search Acc: 0.0885 | Best Op: 5x5 Conv | [3x3: 0.22 | 5x5: 0.23 | Max: 0.18 | Avg: 0.18 | Skip: 0.18]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 59/300 | Search Acc: 0.0910 | Best Op: 5x5 Conv | [3x3: 0.22 | 5x5: 0.23 | Max: 0.18 | Avg: 0.19 | Skip: 0.18]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 60/300 | Search Acc: 0.0850 | Best Op: 5x5 Conv | [3x3: 0.22 | 5x5: 0.23 | Max: 0.18 | Avg: 0.19 | Skip: 0.18]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 61/300 | Search Acc: 0.0855 | Best Op: 5x5 Conv | [3x3: 0.22 | 5x5: 0.23 | Max: 0.18 | Avg: 0.19 | Skip: 0.18]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 62/300 | Search Acc: 0.0865 | Best Op: 5x5 Conv | [3x3: 0.22 | 5x5: 0.23 | Max: 0.18 | Avg: 0.19 | Skip: 0.18]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 63/300 | Search Acc: 0.0925 | Best Op: 5x5 Conv | [3x3: 0.22 | 5x5: 0.23 | Max: 0.18 | Avg: 0.19 | Skip: 0.18]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 64/300 | Search Acc: 0.0890 | Best Op: 5x5 Conv | [3x3: 0.22 | 5x5: 0.23 | Max: 0.18 | Avg: 0.19 | Skip: 0.18]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 65/300 | Search Acc: 0.0925 | Best Op: 5x5 Conv | [3x3: 0.22 | 5x5: 0.23 | Max: 0.18 | Avg: 0.19 | Skip: 0.19]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 66/300 | Search Acc: 0.0890 | Best Op: 5x5 Conv | [3x3: 0.22 | 5x5: 0.23 | Max: 0.18 | Avg: 0.19 | Skip: 0.19]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 67/300 | Search Acc: 0.0925 | Best Op: 5x5 Conv | [3x3: 0.22 | 5x5: 0.23 | Max: 0.18 | Avg: 0.19 | Skip: 0.19]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 68/300 | Search Acc: 0.0930 | Best Op: 5x5 Conv | [3x3: 0.22 | 5x5: 0.23 | Max: 0.18 | Avg: 0.19 | Skip: 0.19]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 69/300 | Search Acc: 0.0930 | Best Op: 5x5 Conv | [3x3: 0.22 | 5x5: 0.23 | Max: 0.18 | Avg: 0.19 | Skip: 0.19]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 70/300 | Search Acc: 0.0855 | Best Op: 5x5 Conv | [3x3: 0.22 | 5x5: 0.23 | Max: 0.18 | Avg: 0.19 | Skip: 0.19]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 71/300 | Search Acc: 0.0885 | Best Op: 5x5 Conv | [3x3: 0.22 | 5x5: 0.23 | Max: 0.17 | Avg: 0.19 | Skip: 0.19]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 72/300 | Search Acc: 0.0890 | Best Op: 5x5 Conv | [3x3: 0.22 | 5x5: 0.23 | Max: 0.17 | Avg: 0.19 | Skip: 0.19]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 73/300 | Search Acc: 0.0945 | Best Op: 5x5 Conv | [3x3: 0.22 | 5x5: 0.23 | Max: 0.17 | Avg: 0.19 | Skip: 0.19]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 74/300 | Search Acc: 0.0955 | Best Op: 5x5 Conv | [3x3: 0.22 | 5x5: 0.23 | Max: 0.17 | Avg: 0.19 | Skip: 0.19]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 75/300 | Search Acc: 0.0945 | Best Op: 5x5 Conv | [3x3: 0.22 | 5x5: 0.23 | Max: 0.17 | Avg: 0.19 | Skip: 0.19]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 76/300 | Search Acc: 0.0995 | Best Op: 5x5 Conv | [3x3: 0.22 | 5x5: 0.23 | Max: 0.17 | Avg: 0.19 | Skip: 0.19]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 77/300 | Search Acc: 0.0920 | Best Op: 5x5 Conv | [3x3: 0.22 | 5x5: 0.23 | Max: 0.17 | Avg: 0.19 | Skip: 0.19]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 78/300 | Search Acc: 0.0920 | Best Op: 5x5 Conv | [3x3: 0.22 | 5x5: 0.23 | Max: 0.17 | Avg: 0.19 | Skip: 0.19]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 79/300 | Search Acc: 0.0885 | Best Op: 5x5 Conv | [3x3: 0.21 | 5x5: 0.23 | Max: 0.17 | Avg: 0.19 | Skip: 0.19]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 80/300 | Search Acc: 0.0940 | Best Op: 5x5 Conv | [3x3: 0.21 | 5x5: 0.23 | Max: 0.17 | Avg: 0.19 | Skip: 0.19]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 81/300 | Search Acc: 0.0930 | Best Op: 5x5 Conv | [3x3: 0.21 | 5x5: 0.23 | Max: 0.17 | Avg: 0.19 | Skip: 0.19]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 82/300 | Search Acc: 0.0980 | Best Op: 5x5 Conv | [3x3: 0.21 | 5x5: 0.23 | Max: 0.17 | Avg: 0.19 | Skip: 0.19]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 83/300 | Search Acc: 0.0990 | Best Op: 5x5 Conv | [3x3: 0.21 | 5x5: 0.23 | Max: 0.17 | Avg: 0.19 | Skip: 0.19]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 84/300 | Search Acc: 0.0960 | Best Op: 5x5 Conv | [3x3: 0.21 | 5x5: 0.23 | Max: 0.17 | Avg: 0.19 | Skip: 0.19]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 85/300 | Search Acc: 0.0940 | Best Op: 5x5 Conv | [3x3: 0.21 | 5x5: 0.23 | Max: 0.17 | Avg: 0.19 | Skip: 0.19]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 86/300 | Search Acc: 0.0925 | Best Op: 5x5 Conv | [3x3: 0.21 | 5x5: 0.23 | Max: 0.17 | Avg: 0.19 | Skip: 0.19]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 87/300 | Search Acc: 0.0935 | Best Op: 5x5 Conv | [3x3: 0.21 | 5x5: 0.23 | Max: 0.17 | Avg: 0.19 | Skip: 0.19]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 88/300 | Search Acc: 0.1000 | Best Op: 5x5 Conv | [3x3: 0.21 | 5x5: 0.23 | Max: 0.17 | Avg: 0.19 | Skip: 0.19]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 89/300 | Search Acc: 0.0935 | Best Op: 5x5 Conv | [3x3: 0.21 | 5x5: 0.23 | Max: 0.17 | Avg: 0.20 | Skip: 0.19]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 90/300 | Search Acc: 0.1010 | Best Op: 5x5 Conv | [3x3: 0.21 | 5x5: 0.23 | Max: 0.17 | Avg: 0.20 | Skip: 0.19]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 91/300 | Search Acc: 0.0980 | Best Op: 5x5 Conv | [3x3: 0.21 | 5x5: 0.23 | Max: 0.17 | Avg: 0.20 | Skip: 0.20]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 92/300 | Search Acc: 0.1025 | Best Op: 5x5 Conv | [3x3: 0.21 | 5x5: 0.23 | Max: 0.17 | Avg: 0.20 | Skip: 0.20]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 93/300 | Search Acc: 0.1015 | Best Op: 5x5 Conv | [3x3: 0.21 | 5x5: 0.23 | Max: 0.17 | Avg: 0.20 | Skip: 0.20]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 94/300 | Search Acc: 0.0920 | Best Op: 5x5 Conv | [3x3: 0.21 | 5x5: 0.23 | Max: 0.17 | Avg: 0.20 | Skip: 0.20]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 95/300 | Search Acc: 0.1020 | Best Op: 5x5 Conv | [3x3: 0.21 | 5x5: 0.23 | Max: 0.17 | Avg: 0.20 | Skip: 0.20]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 96/300 | Search Acc: 0.0895 | Best Op: 5x5 Conv | [3x3: 0.21 | 5x5: 0.23 | Max: 0.17 | Avg: 0.20 | Skip: 0.20]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 97/300 | Search Acc: 0.1025 | Best Op: 5x5 Conv | [3x3: 0.21 | 5x5: 0.23 | Max: 0.17 | Avg: 0.20 | Skip: 0.20]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+DARTS Epoch 98/300 | Search Acc: 0.1010 | Best Op: 5x5 Conv | [3x3: 0.20 | 5x5: 0.23 | Max: 0.17 | Avg: 0.20 | Skip: 0.20]
+C:\Users\SF09\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
